@@ -1,0 +1,6 @@
+torch
+transformers
+nltk
+rouge-score
+language-tool-python
+sentence-transformers   # optional, for semantic similarity
